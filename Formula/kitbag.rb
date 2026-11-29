@@ -1,7 +1,6 @@
 class Kitbag < Formula
   desc "Carry your AI agent setup between Claude Code, Cursor, Codex and more"
   homepage "https://github.com/cargopete/kitbag"
-  version "0.1.12"
   license "MIT"
 
   on_macos do
