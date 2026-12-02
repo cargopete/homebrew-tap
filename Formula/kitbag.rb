@@ -5,23 +5,23 @@ class Kitbag < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cargopete/kitbag/releases/download/v0.1.12/kitbag-aarch64-apple-darwin.tar.gz"
-      sha256 "d9733eecf3650ef679320fe1d2b703cb8f1f3130bb2d3456b7f15224a56c3e6b"
+      url "https://github.com/cargopete/kitbag/releases/download/v0.1.13/kitbag-aarch64-apple-darwin.tar.gz"
+      sha256 "73062cfb6906f3ad7c34fbaa4a39c7b76df3dc97b8eddfd548fb6b2d2dab51d9"
     end
     on_intel do
-      url "https://github.com/cargopete/kitbag/releases/download/v0.1.12/kitbag-x86_64-apple-darwin.tar.gz"
-      sha256 "49deb4007875d89cd9d737493988b5544a54ec690a80fb422ce4ed455e35b04c"
+      url "https://github.com/cargopete/kitbag/releases/download/v0.1.13/kitbag-x86_64-apple-darwin.tar.gz"
+      sha256 "dbc339ce2ef09c4ec7e36ae8dceb9ef63bf6876bfbe83cc1075f66045da58f63"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cargopete/kitbag/releases/download/v0.1.12/kitbag-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "491d13104358b9304a2f7520301727c520126468c9013cce4d48c053d74f58d0"
+      url "https://github.com/cargopete/kitbag/releases/download/v0.1.13/kitbag-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "6630a4f422f5cc996dc7838aadb2d25b2fb9bd1281fcc1aa8881f44964540d77"
     end
     on_intel do
-      url "https://github.com/cargopete/kitbag/releases/download/v0.1.12/kitbag-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "fabadb275a6b92bbeeb66cafd26b7205f5aa9063848046192970886e508172d7"
+      url "https://github.com/cargopete/kitbag/releases/download/v0.1.13/kitbag-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f823b1cf8c08d04e05d0cd555938d368b2a76d35357f5752e34086a119f69e31"
     end
   end
 
